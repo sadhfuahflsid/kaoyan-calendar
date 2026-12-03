@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//kaoyan-pomodoro//kaoyan-plan v18-sprint//CN
+PRODID:-//kaoyan-pomodoro//kaoyan-plan v19-sprint//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:2026 考研冲刺 15 天
@@ -3000,23 +3000,23 @@ UID:20261216-0510@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261216T083000
 DTEND:20261216T104500
-SUMMARY:408 · 真题选择题 1 套（限时 40 分钟）
-DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择题
-  1 套（限时 40 分钟）\n每 50 分钟起身一次\n下一格：23:00
-  上床 · 助眠音频
+SUMMARY:408 · 真题选择 1 套（最后一个新内容日）
+DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择 1 
+ 套（最后一个新内容日）\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择题
-  1 套（限时 40 分钟）\n每 50 分钟起身一次\n下一格：23:00
-  上床 · 助眠音频
+DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择 1 
+ 套（最后一个新内容日）\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择题
-  1 套（限时 40 分钟）\n每 50 分钟起身一次\n下一格：23:00
-  上床 · 助眠音频
+DESCRIPTION:【周三】408 主攻，先做再听\n任务：真题选择 1 
+ 套（最后一个新内容日）\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3239,23 +3239,23 @@ UID:20261217-0510@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261217T083000
 DTEND:20261217T104500
-SUMMARY:408 · 真题选择 1 套 + 只过错题
-DESCRIPTION:【周四】408 主攻，先做再听\n任务：真题选择 1 
- 套 + 只过错题\n每 50 分钟起身一次\n下一格：23:00 上床 ·
-  助眠音频
+SUMMARY:408 · ★ 转纯复习：只过错题，不碰新题
+DESCRIPTION:【周四】408 主攻，先做再听\n任务：★ 转纯复
+ 习：只过错题，不碰新题\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】408 主攻，先做再听\n任务：真题选择 1 
- 套 + 只过错题\n每 50 分钟起身一次\n下一格：23:00 上床 ·
-  助眠音频
+DESCRIPTION:【周四】408 主攻，先做再听\n任务：★ 转纯复
+ 习：只过错题，不碰新题\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】408 主攻，先做再听\n任务：真题选择 1 
- 套 + 只过错题\n每 50 分钟起身一次\n下一格：23:00 上床 ·
-  助眠音频
+DESCRIPTION:【周四】408 主攻，先做再听\n任务：★ 转纯复
+ 习：只过错题，不碰新题\n每 50 分钟起身一次\n下一格：
+ 23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3478,23 +3478,23 @@ UID:20261218-0510@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261218T083000
 DTEND:20261218T104500
-SUMMARY:408 · 只看错题，不做新题
-DESCRIPTION:【周五】408 主攻，先做再听\n任务：只看错题，
- 不做新题\n每 50 分钟起身一次\n下一格：23:00 上床 · 助
- 眠音频
+SUMMARY:408 · 纯复习：只看错题 + 背诵手册
+DESCRIPTION:【周五】408 主攻，先做再听\n任务：纯复习：只
+ 看错题 + 背诵手册\n每 50 分钟起身一次\n下一格：23:00 上
+ 床 · 助眠音频
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】408 主攻，先做再听\n任务：只看错题，
- 不做新题\n每 50 分钟起身一次\n下一格：23:00 上床 · 助
- 眠音频
+DESCRIPTION:【周五】408 主攻，先做再听\n任务：纯复习：只
+ 看错题 + 背诵手册\n每 50 分钟起身一次\n下一格：23:00 上
+ 床 · 助眠音频
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】408 主攻，先做再听\n任务：只看错题，
- 不做新题\n每 50 分钟起身一次\n下一格：23:00 上床 · 助
- 眠音频
+DESCRIPTION:【周五】408 主攻，先做再听\n任务：纯复习：只
+ 看错题 + 背诵手册\n每 50 分钟起身一次\n下一格：23:00 上
+ 床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
