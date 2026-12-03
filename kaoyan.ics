@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//kaoyan-pomodoro//kaoyan-plan v23-sprint//CN
+PRODID:-//kaoyan-pomodoro//kaoyan-plan v24-sprint//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:2026 考研冲刺 15 天
@@ -169,27 +169,49 @@ BEGIN:VEVENT
 UID:20261204-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261204T140000
-DTEND:20261204T161500
-SUMMARY:数学 · 听老师课 · 第二轮回顾 + 真题讲解
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DTEND:20261204T150500
+SUMMARY:数学 · 自己做 · 2016 选填（限时，不查书）
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2016 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2016 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2016 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261204T150500
+DTEND:20261204T161500
+SUMMARY:数学 · 听老师讲 · 听 2016 选填讲解
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2016 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2016 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2016 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -411,24 +433,49 @@ BEGIN:VEVENT
 UID:20261205-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261205T140000
-DTEND:20261205T161500
-SUMMARY:数学 · 听老师课 · 第二轮回顾（续）
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾（续）\n听课位置：按题号拖进度条
- ，只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261205T150500
+SUMMARY:数学 · 自己做 · 2017 选填（限时，不查书）
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：2017 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾（续）\n听课位置：按题号拖进度条
- ，只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：2017 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾（续）\n听课位置：按题号拖进度条
- ，只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：2017 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261205T150500
+DTEND:20261205T161500
+SUMMARY:数学 · 听老师讲 · 听 2017 选填讲解
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2017 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2017 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2017 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -650,27 +697,49 @@ BEGIN:VEVENT
 UID:20261206-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261206T140000
-DTEND:20261206T161500
-SUMMARY:数学 · 听老师课 · 第二轮回顾 + 真题讲解
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DTEND:20261206T150500
+SUMMARY:数学 · 自己做 · 2018 选填（限时，不查书）
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2018 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2018 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 · 第二轮回顾 + 真题讲解\n听课位置：按题号拖进
- 度条，只听自己卡住的题\n下一格：23:00 上床 · 助眠音
- 频
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2018 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261206T150500
+DTEND:20261206T161500
+SUMMARY:数学 · 听老师讲 · 听 2018 选填讲解
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2018 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2018 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2018 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -892,24 +961,49 @@ BEGIN:VEVENT
 UID:20261207-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261207T140000
-DTEND:20261207T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261207T150500
+SUMMARY:数学 · 自己做 · 2019 选填（限时，不查书）
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：2019 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：2019 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：2019 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261207T150500
+DTEND:20261207T161500
+SUMMARY:数学 · 听老师讲 · 听 2019 选填讲解
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2019 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2019 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2019 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1131,24 +1225,49 @@ BEGIN:VEVENT
 UID:20261208-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261208T140000
-DTEND:20261208T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261208T150500
+SUMMARY:数学 · 自己做 · 2020 选填（限时，不查书）
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2020 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2020 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2020 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261208T150500
+DTEND:20261208T161500
+SUMMARY:数学 · 听老师讲 · 听 2020 选填讲解
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2020 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2020 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2020 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1370,24 +1489,49 @@ BEGIN:VEVENT
 UID:20261209-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261209T140000
-DTEND:20261209T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261209T150500
+SUMMARY:数学 · 自己做 · 2021 选填（限时，不查书）
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2021 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2021 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2021 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261209T150500
+DTEND:20261209T161500
+SUMMARY:数学 · 听老师讲 · 听 2021 选填讲解
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2021 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2021 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2021 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1609,24 +1753,49 @@ BEGIN:VEVENT
 UID:20261210-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261210T140000
-DTEND:20261210T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261210T150500
+SUMMARY:数学 · 自己做 · 2022 选填（限时，不查书）
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：2022 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：2022 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：2022 选填（限时，不查书）\n写不出来的先跳过，把
+ 题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261210T150500
+DTEND:20261210T161500
+SUMMARY:数学 · 听老师讲 · 听 2022 选填讲解
+DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2022 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2022 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2022 
+ 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1848,24 +2017,50 @@ BEGIN:VEVENT
 UID:20261211-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261211T140000
-DTEND:20261211T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261211T150500
+SUMMARY:数学 · 自己做 · 2023 整套（限时，写不完的记下题
+ 号）
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2023 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2023 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：2023 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261211T150500
+DTEND:20261211T161500
+SUMMARY:数学 · 听老师讲 · 听 2023 整套讲解
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2087,24 +2282,49 @@ BEGIN:VEVENT
 UID:20261212-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261212T140000
-DTEND:20261212T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261212T150500
+SUMMARY:数学 · 自己做 · 重写 2023 写不出的题
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2023 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2023 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周六】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2023 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261212T150500
+DTEND:20261212T161500
+SUMMARY:数学 · 听老师讲 · 听 2023 未听懂的部分
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2023 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2023 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2023 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2326,24 +2546,50 @@ BEGIN:VEVENT
 UID:20261213-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261213T140000
-DTEND:20261213T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261213T150500
+SUMMARY:数学 · 自己做 · 2024 整套（限时，写不完的记下题
+ 号）
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2024 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2024 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周日】先自己做，不许翻书、不许看答案\n任
+ 务：2024 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261213T150500
+DTEND:20261213T161500
+SUMMARY:数学 · 听老师讲 · 听 2024 整套讲解
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2565,24 +2811,49 @@ BEGIN:VEVENT
 UID:20261214-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261214T140000
-DTEND:20261214T161500
-SUMMARY:数学 · 听老师课 + 选填 1 套
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 选填 1 套\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261214T150500
+SUMMARY:数学 · 自己做 · 重写 2024 写不出的题
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2024 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 选填 1 套\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2024 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】数学：跟着老师第二轮走\n任务：听老
- 师课 + 选填 1 套\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周一】先自己做，不许翻书、不许看答案\n任
+ 务：重写 2024 写不出的题\n写不出来的先跳过，把题号记
+ 在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261214T150500
+DTEND:20261214T161500
+SUMMARY:数学 · 听老师讲 · 听 2024 未听懂的部分
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2024 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2024 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2024 
+ 未听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
+ 一格：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2804,24 +3075,50 @@ BEGIN:VEVENT
 UID:20261215-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261215T140000
-DTEND:20261215T161500
-SUMMARY:数学 · 听老师课 + 重写当天错题
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261215T150500
+SUMMARY:数学 · 自己做 · 2025 整套（限时，写不完的记下题
+ 号）
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2025 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2025 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】数学：跟着老师第二轮走\n任务：听老
- 师课 + 重写当天错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周二】先自己做，不许翻书、不许看答案\n任
+ 务：2025 整套（限时，写不完的记下题号）\n写不出来的
+ 先跳过，把题号记在纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261215T150500
+DTEND:20261215T161500
+SUMMARY:数学 · 听老师讲 · 听 2025 整套讲解
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3043,24 +3340,49 @@ BEGIN:VEVENT
 UID:20261216-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261216T140000
-DTEND:20261216T161500
-SUMMARY:数学 · 听老师课收尾 + 重写错题
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课收尾 + 重写错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261216T150500
+SUMMARY:数学 · 自己做 · 2026 整套（限时）
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2026 整套（限时）\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课收尾 + 重写错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2026 整套（限时）\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】数学：跟着老师第二轮走\n任务：听老
- 师课收尾 + 重写错题\n听课位置：按题号拖进度条，只听
- 自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周三】先自己做，不许翻书、不许看答案\n任
+ 务：2026 整套（限时）\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261216T150500
+DTEND:20261216T161500
+SUMMARY:数学 · 听老师讲 · 听 2026 整套讲解
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
+ 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
+ ：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3282,24 +3604,46 @@ BEGIN:VEVENT
 UID:20261217-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261217T140000
-DTEND:20261217T161500
-SUMMARY:数学 · 纯复习：错题重写 + 公式默写
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：纯复
- 习：错题重写 + 公式默写\n听课位置：按题号拖进度条，
- 只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261217T150500
+SUMMARY:数学 · 自己做 · 纯复习：错题重写
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题重写\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：纯复
- 习：错题重写 + 公式默写\n听课位置：按题号拖进度条，
- 只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题重写\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】数学：跟着老师第二轮走\n任务：纯复
- 习：错题重写 + 公式默写\n听课位置：按题号拖进度条，
- 只听自己卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周四】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题重写\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261217T150500
+DTEND:20261217T161500
+SUMMARY:数学 · 第二段 · 公式默写 + 看笔记
+DESCRIPTION:【周四】任务：公式默写 + 看笔记\n不碰新题，
+ 只把会做的写熟\n下一格：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周四】任务：公式默写 + 看笔记\n不碰新题，
+ 只把会做的写熟\n下一格：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周四】任务：公式默写 + 看笔记\n不碰新题，
+ 只把会做的写熟\n下一格：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3521,24 +3865,46 @@ BEGIN:VEVENT
 UID:20261218-0840@kaoyan.local
 DTSTAMP:20261203T090000Z
 DTSTART:20261218T140000
-DTEND:20261218T161500
-SUMMARY:数学 · 公式默写 + 错题速览
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：公式
- 默写 + 错题速览\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DTEND:20261218T150500
+SUMMARY:数学 · 自己做 · 纯复习：错题速览
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题速览\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：公式
- 默写 + 错题速览\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题速览\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】数学：跟着老师第二轮走\n任务：公式
- 默写 + 错题速览\n听课位置：按题号拖进度条，只听自己
- 卡住的题\n下一格：23:00 上床 · 助眠音频
+DESCRIPTION:【周五】先自己做，不许翻书、不许看答案\n任
+ 务：纯复习：错题速览\n写不出来的先跳过，把题号记在
+ 纸上\n下一格：15:05 听讲
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-0905@kaoyan.local
+DTSTAMP:20261203T090000Z
+DTSTART:20261218T150500
+DTEND:20261218T161500
+SUMMARY:数学 · 第二段 · 公式默写 + 收拾考试用品
+DESCRIPTION:【周五】任务：公式默写 + 收拾考试用品\n不碰
+ 新题，只把会做的写熟\n下一格：23:00 上床 · 助眠音频
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】任务：公式默写 + 收拾考试用品\n不碰
+ 新题，只把会做的写熟\n下一格：23:00 上床 · 助眠音频
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【周五】任务：公式默写 + 收拾考试用品\n不碰
+ 新题，只把会做的写熟\n下一格：23:00 上床 · 助眠音频
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
