@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//kaoyan-pomodoro//kaoyan-plan v30-xdf//CN
+PRODID:-//kaoyan-pomodoro//kaoyan-plan v31-xdf//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:2026 考研冲刺（新东方作息）
@@ -11,19 +11,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T080000
 DTEND:20261204T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -33,25 +33,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T083000
 DTEND:20261204T093000
 SUMMARY:数学 · 自己做 · 2017 选填（限时，不查书）
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2017 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：2017 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2017 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：2017 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2017 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：2017 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -61,19 +58,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T093000
 DTEND:20261204T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -84,21 +78,18 @@ DTSTART:20261204T094000
 DTEND:20261204T104000
 SUMMARY:数学 · 听老师讲 · 听 2017 选填讲解
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2017 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2017 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2017 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -108,16 +99,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T104000
 DTEND:20261204T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -127,22 +118,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T105000
 DTEND:20261204T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -152,22 +140,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T113000
 DTEND:20261204T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -177,19 +162,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T134500
 DTEND:20261204T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -200,21 +185,18 @@ DTSTART:20261204T140000
 DTEND:20261204T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -243,19 +225,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T153500
 DTEND:20261204T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -265,19 +247,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T170000
 DTEND:20261204T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -287,19 +266,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T183000
 DTEND:20261204T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -309,16 +285,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T193000
 DTEND:20261204T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -328,19 +304,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T194500
 DTEND:20261204T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -350,19 +323,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T203000
 DTEND:20261204T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -372,19 +342,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T204500
 DTEND:20261204T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -394,19 +361,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261204T205000
 DTEND:20261204T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -416,19 +380,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T080000
 DTEND:20261205T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -438,25 +402,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T083000
 DTEND:20261205T093000
 SUMMARY:数学 · 自己做 · 2018 选填（限时，不查书）
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2018 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2018 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2018 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2018 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2018 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2018 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -466,19 +427,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T093000
 DTEND:20261205T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -489,21 +447,18 @@ DTSTART:20261205T094000
 DTEND:20261205T104000
 SUMMARY:数学 · 听老师讲 · 听 2018 选填讲解
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2018 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2018 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2018 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -513,16 +468,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T104000
 DTEND:20261205T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -532,22 +487,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T105000
 DTEND:20261205T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -557,22 +509,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T113000
 DTEND:20261205T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -582,19 +531,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T134500
 DTEND:20261205T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -605,21 +554,18 @@ DTSTART:20261205T140000
 DTEND:20261205T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -648,19 +594,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T153500
 DTEND:20261205T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -670,19 +616,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T170000
 DTEND:20261205T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -692,19 +635,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T183000
 DTEND:20261205T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -714,16 +654,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T193000
 DTEND:20261205T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -733,19 +673,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T194500
 DTEND:20261205T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -755,19 +692,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T203000
 DTEND:20261205T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -777,19 +711,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T204500
 DTEND:20261205T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -799,19 +730,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261205T205000
 DTEND:20261205T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -821,19 +749,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T080000
 DTEND:20261206T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -843,25 +771,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T083000
 DTEND:20261206T093000
 SUMMARY:数学 · 自己做 · 2019 选填（限时，不查书）
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2019 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：2019 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2019 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：2019 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2019 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：2019 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -871,19 +796,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T093000
 DTEND:20261206T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -894,21 +816,18 @@ DTSTART:20261206T094000
 DTEND:20261206T104000
 SUMMARY:数学 · 听老师讲 · 听 2019 选填讲解
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2019 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2019 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2019 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -918,16 +837,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T104000
 DTEND:20261206T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -937,22 +856,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T105000
 DTEND:20261206T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -962,22 +878,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T113000
 DTEND:20261206T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -987,19 +900,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T134500
 DTEND:20261206T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1010,21 +923,18 @@ DTSTART:20261206T140000
 DTEND:20261206T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1053,19 +963,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T153500
 DTEND:20261206T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1075,19 +985,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T170000
 DTEND:20261206T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1097,19 +1004,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T183000
 DTEND:20261206T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1119,16 +1023,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T193000
 DTEND:20261206T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1138,19 +1042,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T194500
 DTEND:20261206T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1160,19 +1061,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T203000
 DTEND:20261206T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1182,19 +1080,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T204500
 DTEND:20261206T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1204,19 +1099,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261206T205000
 DTEND:20261206T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1226,19 +1118,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T080000
 DTEND:20261207T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1248,25 +1140,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T083000
 DTEND:20261207T093000
 SUMMARY:数学 · 自己做 · 2020 选填（限时，不查书）
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2020 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2020 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2020 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2020 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2020 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2020 选填（限时，不查书）\n写不出来的记下题号\n下
+ 一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1276,19 +1165,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T093000
 DTEND:20261207T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1299,21 +1185,18 @@ DTSTART:20261207T094000
 DTEND:20261207T104000
 SUMMARY:数学 · 听老师讲 · 听 2020 选填讲解
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2020 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2020 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2020 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 选填讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1323,16 +1206,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T104000
 DTEND:20261207T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1342,22 +1225,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T105000
 DTEND:20261207T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1367,22 +1247,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T113000
 DTEND:20261207T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1392,19 +1269,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T134500
 DTEND:20261207T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1415,21 +1292,18 @@ DTSTART:20261207T140000
 DTEND:20261207T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1458,19 +1332,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T153500
 DTEND:20261207T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1480,19 +1354,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T170000
 DTEND:20261207T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1502,19 +1373,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T183000
 DTEND:20261207T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1524,16 +1392,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T193000
 DTEND:20261207T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1543,19 +1411,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T194500
 DTEND:20261207T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1565,19 +1430,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T203000
 DTEND:20261207T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1587,19 +1449,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T204500
 DTEND:20261207T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1609,19 +1468,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261207T205000
 DTEND:20261207T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1631,19 +1487,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261208T080000
 DTEND:20261208T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 数学
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 数学
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 数学
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1651,360 +1504,258 @@ BEGIN:VEVENT
 UID:20261208-0510@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261208T083000
-DTEND:20261208T093000
-SUMMARY:数学 · 自己做 · 2021 选填（限时，不查书）
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2021 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DTEND:20261208T095000
+SUMMARY:数学 · 自己做
+DESCRIPTION:先自己做，不许翻书、不许看答案\n写不出来的
+ 记下题号\n下一格：09:50 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2021 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:先自己做，不许翻书、不许看答案\n写不出来的
+ 记下题号\n下一格：09:50 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2021 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:先自己做，不许翻书、不许看答案\n写不出来的
+ 记下题号\n下一格：09:50 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0570@kaoyan.local
+UID:20261208-0590@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T093000
-DTEND:20261208T094000
+DTSTART:20261208T095000
+DTEND:20261208T100000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息\n下一格：10:00 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息\n下一格：10:00 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息\n下一格：10:00 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0580@kaoyan.local
+UID:20261208-0600@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T094000
-DTEND:20261208T104000
-SUMMARY:数学 · 听老师讲 · 听 2021 选填讲解
-DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2021 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+DTSTART:20261208T100000
+DTEND:20261208T110000
+SUMMARY:数学 · 听老师讲
+DESCRIPTION:带着题号去听，只听卡住的题\n下一格：11:00 休
+ 息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2021 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+DESCRIPTION:带着题号去听，只听卡住的题\n下一格：11:00 休
+ 息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2021 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+DESCRIPTION:带着题号去听，只听卡住的题\n下一格：11:00 休
+ 息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0640@kaoyan.local
+UID:20261208-0660@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T104000
-DTEND:20261208T105000
+DTSTART:20261208T110000
+DTEND:20261208T111000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：11:10 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：11:10 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：11:10 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0650@kaoyan.local
+UID:20261208-0670@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T105000
-DTEND:20261208T113000
+DTSTART:20261208T111000
+DTEND:20261208T120000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208-0690@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261208T113000
-DTEND:20261208T134500
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:错题重写一遍，写「错因一句话」\n下一格：12:0
+ 0 午饭
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:错题重写一遍，写「错因一句话」\n下一格：12:0
+ 0 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:错题重写一遍，写「错因一句话」\n下一格：12:0
+ 0 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0825@kaoyan.local
+UID:20261208-0720@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T134500
-DTEND:20261208T140000
-SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DTSTART:20261208T120000
+DTEND:20261208T130000
+SUMMARY:午饭 + 午休
+DESCRIPTION:必须睡 20 分钟\n13:20 到教室坐好
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:必须睡 20 分钟\n13:20 到教室坐好
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:必须睡 20 分钟\n13:20 到教室坐好
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0840@kaoyan.local
+UID:20261208-0780@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T140000
-DTEND:20261208T152000
-SUMMARY:408（上半）
-DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208-0920@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261208T152000
-DTEND:20261208T153500
-SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DTSTART:20261208T130000
+DTEND:20261208T132000
+SUMMARY:通勤 · 去教室
+DESCRIPTION:提前到，别卡点\n下一格：13:20 英语阅读课
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:提前到，别卡点\n下一格：13:20 英语阅读课
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:提前到，别卡点\n下一格：13:20 英语阅读课
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-0935@kaoyan.local
+UID:20261208-0800@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T153500
-DTEND:20261208T170000
-SUMMARY:408（下半）
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
-CATEGORIES:核心
+DTSTART:20261208T132000
+DTEND:20261208T172000
+SUMMARY:英语阅读课（新东方面授）
+DESCRIPTION:最后两节课之一，认真听\n重点记：定位词、选
+ 项设置方式、时间分配\n下一格：17:20 晚饭
+CATEGORIES:课程
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:最后两节课之一，认真听\n重点记：定位词、选
+ 项设置方式、时间分配\n下一格：17:20 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:最后两节课之一，认真听\n重点记：定位词、选
+ 项设置方式、时间分配\n下一格：17:20 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1020@kaoyan.local
+UID:20261208-1040@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T170000
-DTEND:20261208T183000
+DTSTART:20261208T172000
+DTEND:20261208T184000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:40 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:40 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:40 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1110@kaoyan.local
+UID:20261208-1120@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T183000
-DTEND:20261208T193000
+DTSTART:20261208T184000
+DTEND:20261208T194000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:40 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:40 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:40 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1170@kaoyan.local
+UID:20261208-1180@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T193000
-DTEND:20261208T194500
+DTSTART:20261208T194000
+DTEND:20261208T195500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1185@kaoyan.local
+UID:20261208-1195@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T194500
-DTEND:20261208T203000
+DTSTART:20261208T195500
+DTEND:20261208T204000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四大题要点，只背关键词\n下一格：20:40 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四大题要点，只背关键词\n下一格：20:40 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四大题要点，只背关键词\n下一格：20:40 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1230@kaoyan.local
+UID:20261208-1240@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261208T203000
-DTEND:20261208T204500
-SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208-1245@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261208T204500
+DTSTART:20261208T204000
 DTEND:20261208T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2014,19 +1765,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261208T205000
 DTEND:20261208T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2036,19 +1784,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261209T080000
 DTEND:20261209T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治课
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治课
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治课
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2056,360 +1801,179 @@ BEGIN:VEVENT
 UID:20261209-0510@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261209T083000
-DTEND:20261209T093000
-SUMMARY:数学 · 自己做 · 2022 选填（限时，不查书）
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2022 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
-CATEGORIES:核心
+DTEND:20261209T120000
+SUMMARY:政治课（新东方面授）
+DESCRIPTION:最后两节课之一，认真听\n重点记：肖四大题答
+ 题框架、时政热点\n下一格：12:00 午饭
+CATEGORIES:课程
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2022 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:最后两节课之一，认真听\n重点记：肖四大题答
+ 题框架、时政热点\n下一格：12:00 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2022 选填（限时，
- 不查书）\n写不出来的先跳过，把题号记在纸上\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:最后两节课之一，认真听\n重点记：肖四大题答
+ 题框架、时政热点\n下一格：12:00 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-0570@kaoyan.local
+UID:20261209-0720@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T093000
-DTEND:20261209T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DTSTART:20261209T120000
+DTEND:20261209T132000
+SUMMARY:午饭 + 午休
+DESCRIPTION:必须睡 20 分钟\n下一格：13:20 政治课
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:必须睡 20 分钟\n下一格：13:20 政治课
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:必须睡 20 分钟\n下一格：13:20 政治课
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-0580@kaoyan.local
+UID:20261209-0800@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T094000
-DTEND:20261209T104000
-SUMMARY:数学 · 听老师讲 · 听 2022 选填讲解
-DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2022 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
-CATEGORIES:核心
+DTSTART:20261209T132000
+DTEND:20261209T160000
+SUMMARY:政治课（新东方面授，续）
+DESCRIPTION:上午没讲完的部分\n下一格：16:00 休息
+CATEGORIES:课程
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2022 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+DESCRIPTION:上午没讲完的部分\n下一格：16:00 休息
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2022 
- 选填讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+DESCRIPTION:上午没讲完的部分\n下一格：16:00 休息
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-0640@kaoyan.local
+UID:20261209-0960@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T104000
-DTEND:20261209T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DTSTART:20261209T160000
+DTEND:20261209T163000
+SUMMARY:休息 · 30 分钟
+DESCRIPTION:课上完先松一下\n下一格：16:30 数学补回
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:课上完先松一下\n下一格：16:30 数学补回
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:课上完先松一下\n下一格：16:30 数学补回
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-0650@kaoyan.local
+UID:20261209-0990@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T105000
-DTEND:20261209T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DTSTART:20261209T163000
+DTEND:20261209T173000
+SUMMARY:数学 · 补回今天落下的
+DESCRIPTION:今天数学被课挤掉，这段补\n只做选填，不用听
+ 完整体\n下一格：17:30 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:今天数学被课挤掉，这段补\n只做选填，不用听
+ 完整体\n下一格：17:30 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:今天数学被课挤掉，这段补\n只做选填，不用听
+ 完整体\n下一格：17:30 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-0690@kaoyan.local
+UID:20261209-1050@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T113000
-DTEND:20261209T134500
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-0825@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T134500
-DTEND:20261209T140000
-SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-0840@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T140000
-DTEND:20261209T152000
-SUMMARY:408（上半）
-DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-0920@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T152000
-DTEND:20261209T153500
-SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-0935@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T153500
-DTEND:20261209T170000
-SUMMARY:408（下半）
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-1020@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T170000
-DTEND:20261209T183000
+DTSTART:20261209T173000
+DTEND:20261209T185000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:50 408
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:50 408
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:50 408
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-1110@kaoyan.local
+UID:20261209-1130@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T183000
-DTEND:20261209T193000
-SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DTSTART:20261209T185000
+DTEND:20261209T200000
+SUMMARY:408（补回今天落下的）
+DESCRIPTION:今天 408 被课挤掉，这段补\n按课程进度走\n下一
+ 格：20:00 休息
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:今天 408 被课挤掉，这段补\n按课程进度走\n下一
+ 格：20:00 休息
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:今天 408 被课挤掉，这段补\n按课程进度走\n下一
+ 格：20:00 休息
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-1170@kaoyan.local
+UID:20261209-1200@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T193000
-DTEND:20261209T194500
-SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DTSTART:20261209T200000
+DTEND:20261209T201000
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：20:10 收拾
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：20:10 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：20:10 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-1185@kaoyan.local
+UID:20261209-1210@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261209T194500
-DTEND:20261209T203000
-SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-1230@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T203000
-DTEND:20261209T204500
-SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209-1245@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261209T204500
+DTSTART:20261209T201000
 DTEND:20261209T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2419,19 +1983,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261209T205000
 DTEND:20261209T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2441,19 +2002,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T080000
 DTEND:20261210T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2463,25 +2024,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T083000
 DTEND:20261210T093000
 SUMMARY:数学 · 自己做 · 2023 整套（写不完的记下题号）
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2023 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：2023 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2023 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：2023 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2023 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：2023 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2491,19 +2049,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T093000
 DTEND:20261210T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2514,21 +2069,18 @@ DTSTART:20261210T094000
 DTEND:20261210T104000
 SUMMARY:数学 · 听老师讲 · 听 2023 整套讲解
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2023 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2023 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2023 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2538,16 +2090,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T104000
 DTEND:20261210T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2557,22 +2109,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T105000
 DTEND:20261210T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2582,22 +2131,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T113000
 DTEND:20261210T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2607,19 +2153,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T134500
 DTEND:20261210T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2630,21 +2176,18 @@ DTSTART:20261210T140000
 DTEND:20261210T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2673,19 +2216,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T153500
 DTEND:20261210T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2695,19 +2238,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T170000
 DTEND:20261210T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2717,19 +2257,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T183000
 DTEND:20261210T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2739,16 +2276,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T193000
 DTEND:20261210T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2758,19 +2295,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T194500
 DTEND:20261210T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2780,19 +2314,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T203000
 DTEND:20261210T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2802,19 +2333,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T204500
 DTEND:20261210T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2824,19 +2352,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261210T205000
 DTEND:20261210T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2846,19 +2371,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T080000
 DTEND:20261211T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2868,25 +2393,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T083000
 DTEND:20261211T093000
 SUMMARY:数学 · 自己做 · 重写 2023 写不出的题
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2023 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2023 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2023 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2023 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2023 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2023 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2896,19 +2418,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T093000
 DTEND:20261211T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2919,21 +2438,21 @@ DTSTART:20261211T094000
 DTEND:20261211T104000
 SUMMARY:数学 · 听老师讲 · 听 2023 没听懂的部分
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】带着刚记下的题号去听\n任务：听 2023 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2943,16 +2462,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T104000
 DTEND:20261211T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2962,22 +2481,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T105000
 DTEND:20261211T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2987,22 +2503,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T113000
 DTEND:20261211T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3012,19 +2525,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T134500
 DTEND:20261211T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3035,21 +2548,18 @@ DTSTART:20261211T140000
 DTEND:20261211T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3078,19 +2588,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T153500
 DTEND:20261211T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3100,19 +2610,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T170000
 DTEND:20261211T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3122,19 +2629,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T183000
 DTEND:20261211T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3144,16 +2648,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T193000
 DTEND:20261211T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3163,19 +2667,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T194500
 DTEND:20261211T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3185,19 +2686,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T203000
 DTEND:20261211T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3207,19 +2705,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T204500
 DTEND:20261211T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3229,19 +2724,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261211T205000
 DTEND:20261211T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3251,19 +2743,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T080000
 DTEND:20261212T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周六】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3273,25 +2765,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T083000
 DTEND:20261212T093000
 SUMMARY:数学 · 自己做 · 2024 整套（写不完的记下题号）
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2024 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2024 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2024 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2024 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2024 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周六】8:30 准时开始，对齐考场时间轴\n任务
+ ：2024 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3301,19 +2790,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T093000
 DTEND:20261212T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3324,21 +2810,18 @@ DTSTART:20261212T094000
 DTEND:20261212T104000
 SUMMARY:数学 · 听老师讲 · 听 2024 整套讲解
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2024 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2024 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】带着刚记下的题号去听\n任务：听 2024 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3348,16 +2831,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T104000
 DTEND:20261212T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3367,22 +2850,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T105000
 DTEND:20261212T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周六】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3392,22 +2872,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T113000
 DTEND:20261212T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3417,19 +2894,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T134500
 DTEND:20261212T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3440,21 +2917,18 @@ DTSTART:20261212T140000
 DTEND:20261212T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周六】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3483,19 +2957,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T153500
 DTEND:20261212T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周六】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3505,19 +2979,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T170000
 DTEND:20261212T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3527,19 +2998,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T183000
 DTEND:20261212T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3549,16 +3017,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T193000
 DTEND:20261212T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3568,19 +3036,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T194500
 DTEND:20261212T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3590,19 +3055,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T203000
 DTEND:20261212T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3612,19 +3074,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T204500
 DTEND:20261212T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3634,19 +3093,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261212T205000
 DTEND:20261212T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3656,19 +3112,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T080000
 DTEND:20261213T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周日】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3678,25 +3134,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T083000
 DTEND:20261213T093000
 SUMMARY:数学 · 自己做 · 重写 2024 写不出的题
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2024 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2024 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2024 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2024 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2024 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周日】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2024 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3706,19 +3159,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T093000
 DTEND:20261213T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3729,21 +3179,21 @@ DTSTART:20261213T094000
 DTEND:20261213T104000
 SUMMARY:数学 · 听老师讲 · 听 2024 没听懂的部分
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】带着刚记下的题号去听\n任务：听 2024 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3753,16 +3203,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T104000
 DTEND:20261213T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3772,22 +3222,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T105000
 DTEND:20261213T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周日】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3797,22 +3244,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T113000
 DTEND:20261213T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3822,19 +3266,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T134500
 DTEND:20261213T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3845,21 +3289,18 @@ DTSTART:20261213T140000
 DTEND:20261213T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周日】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3888,19 +3329,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T153500
 DTEND:20261213T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周日】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3910,19 +3351,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T170000
 DTEND:20261213T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3932,19 +3370,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T183000
 DTEND:20261213T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3954,16 +3389,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T193000
 DTEND:20261213T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3973,19 +3408,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T194500
 DTEND:20261213T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3995,19 +3427,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T203000
 DTEND:20261213T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4017,19 +3446,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T204500
 DTEND:20261213T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4039,19 +3465,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261213T205000
 DTEND:20261213T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4061,19 +3484,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T080000
 DTEND:20261214T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周一】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4083,25 +3506,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T083000
 DTEND:20261214T093000
 SUMMARY:数学 · 自己做 · 2025 整套（写不完的记下题号）
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2025 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2025 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2025 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2025 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2025 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周一】8:30 准时开始，对齐考场时间轴\n任务
+ ：2025 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4111,19 +3531,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T093000
 DTEND:20261214T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4134,21 +3551,18 @@ DTSTART:20261214T094000
 DTEND:20261214T104000
 SUMMARY:数学 · 听老师讲 · 听 2025 整套讲解
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2025 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2025 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】带着刚记下的题号去听\n任务：听 2025 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4158,16 +3572,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T104000
 DTEND:20261214T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4177,22 +3591,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T105000
 DTEND:20261214T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周一】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4202,22 +3613,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T113000
 DTEND:20261214T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4227,19 +3635,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T134500
 DTEND:20261214T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4250,21 +3658,18 @@ DTSTART:20261214T140000
 DTEND:20261214T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周一】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4293,19 +3698,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T153500
 DTEND:20261214T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周一】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4315,19 +3720,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T170000
 DTEND:20261214T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4337,19 +3739,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T183000
 DTEND:20261214T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4359,16 +3758,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T193000
 DTEND:20261214T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4378,19 +3777,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T194500
 DTEND:20261214T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4400,19 +3796,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T203000
 DTEND:20261214T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4422,19 +3815,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T204500
 DTEND:20261214T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4444,19 +3834,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261214T205000
 DTEND:20261214T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4466,19 +3853,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T080000
 DTEND:20261215T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周二】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周二】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周二】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4488,25 +3875,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T083000
 DTEND:20261215T093000
 SUMMARY:数学 · 自己做 · 重写 2025 写不出的题
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2025 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2025 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2025 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2025 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2025 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周二】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2025 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4516,19 +3900,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T093000
 DTEND:20261215T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4539,21 +3920,21 @@ DTSTART:20261215T094000
 DTEND:20261215T104000
 SUMMARY:数学 · 听老师讲 · 听 2025 没听懂的部分
 DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周二】带着刚记下的题号去听\n任务：听 2025 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4563,16 +3944,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T104000
 DTEND:20261215T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4582,22 +3963,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T105000
 DTEND:20261215T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周二】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周二】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周二】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4607,22 +3985,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T113000
 DTEND:20261215T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4632,19 +4007,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T134500
 DTEND:20261215T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4655,21 +4030,18 @@ DTSTART:20261215T140000
 DTEND:20261215T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周二】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4698,19 +4070,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T153500
 DTEND:20261215T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周二】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4720,19 +4092,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T170000
 DTEND:20261215T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4742,19 +4111,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T183000
 DTEND:20261215T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4764,16 +4130,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T193000
 DTEND:20261215T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4783,19 +4149,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T194500
 DTEND:20261215T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4805,19 +4168,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T203000
 DTEND:20261215T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4827,19 +4187,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T204500
 DTEND:20261215T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4849,19 +4206,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261215T205000
 DTEND:20261215T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4871,19 +4225,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T080000
 DTEND:20261216T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周三】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周三】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周三】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4893,25 +4247,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T083000
 DTEND:20261216T093000
 SUMMARY:数学 · 自己做 · 2026 整套（写不完的记下题号）
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2026 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n任务
+ ：2026 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2026 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n任务
+ ：2026 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：2026 整套（写不完
- 的记下题号）\n写不出来的先跳过，把题号记在纸上\n下
- 一格：09:30 休息 10 分钟
+DESCRIPTION:【周三】8:30 准时开始，对齐考场时间轴\n任务
+ ：2026 整套（写不完的记下题号）\n写不出来的记下题号\
+ n下一格：09:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4921,19 +4272,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T093000
 DTEND:20261216T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4944,21 +4292,18 @@ DTSTART:20261216T094000
 DTEND:20261216T104000
 SUMMARY:数学 · 听老师讲 · 听 2026 整套讲解
 DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周三】带着刚记下的题号去听\n任务：听 2026 
- 整套讲解\n按题号拖进度条，只听自己卡住的题\n下一格
- ：10:40 休息 10 分钟
+ 整套讲解\n只听自己卡住的题\n下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4968,16 +4313,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T104000
 DTEND:20261216T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4987,22 +4332,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T105000
 DTEND:20261216T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周三】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周三】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周三】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5012,22 +4354,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T113000
 DTEND:20261216T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5037,19 +4376,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T134500
 DTEND:20261216T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:上个厕所、喝水、摆好资料\n14:00 准点开始，对
+ 齐考场时间轴
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5060,21 +4399,18 @@ DTSTART:20261216T140000
 DTEND:20261216T152000
 SUMMARY:408（上半）
 DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周三】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+ ：按课程进度走\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5103,19 +4439,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T153500
 DTEND:20261216T170000
 SUMMARY:408（下半）
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:【周三】接着上半的内容\n17:00 收手，正好考场
+ 交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5125,19 +4461,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T170000
 DTEND:20261216T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治选择
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5147,19 +4480,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T183000
 DTEND:20261216T193000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:只做选择，立刻订正\n下一格：19:30 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5169,16 +4499,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T193000
 DTEND:20261216T194500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:45 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5188,19 +4518,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T194500
 DTEND:20261216T203000
 SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
+DESCRIPTION:肖四要点，只背关键词\n下一格：20:30 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5210,19 +4537,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T203000
 DTEND:20261216T204500
 SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:作文模板默写或 1 篇阅读\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5232,19 +4556,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T204500
 DTEND:20261216T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5254,19 +4575,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261216T205000
 DTEND:20261216T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5276,19 +4594,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T080000
 DTEND:20261217T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周四】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5298,25 +4616,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T083000
 DTEND:20261217T093000
 SUMMARY:数学 · 自己做 · 重写 2026 写不出的题
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2026 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2026 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2026 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2026 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：重写 2026 写不出的
- 题\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周四】8:30 准时开始，对齐考场时间轴\n任务
+ ：重写 2026 写不出的题\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5326,19 +4641,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T093000
 DTEND:20261217T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5349,21 +4661,21 @@ DTSTART:20261217T094000
 DTEND:20261217T104000
 SUMMARY:数学 · 听老师讲 · 听 2026 没听懂的部分
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2026 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2026 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【周四】带着刚记下的题号去听\n任务：听 2026 
- 没听懂的部分\n按题号拖进度条，只听自己卡住的题\n下
- 一格：10:40 休息 10 分钟
+ 没听懂的部分\n只听自己卡住的题\n下一格：10:40 休息 10 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5373,16 +4685,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T104000
 DTEND:20261217T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5392,22 +4704,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T105000
 DTEND:20261217T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周四】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5417,22 +4726,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T113000
 DTEND:20261217T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5442,19 +4748,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T134500
 DTEND:20261217T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5463,23 +4766,20 @@ UID:20261217-0840@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261217T140000
 DTEND:20261217T152000
-SUMMARY:408（上半）
-DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+SUMMARY:英语 · 整套阅读（限时）
+DESCRIPTION:【周四】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+DESCRIPTION:【周四】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+DESCRIPTION:【周四】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5489,16 +4789,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T152000
 DTEND:20261217T153500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5507,20 +4807,20 @@ UID:20261217-0935@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261217T153500
 DTEND:20261217T170000
-SUMMARY:408（下半）
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+SUMMARY:英语 · 作文默写
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周四】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5530,19 +4830,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T170000
 DTEND:20261217T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5550,84 +4847,59 @@ BEGIN:VEVENT
 UID:20261217-1110@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261217T183000
-DTEND:20261217T193000
+DTEND:20261217T194000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周四】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周四】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周四】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-1170@kaoyan.local
+UID:20261217-1180@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261217T193000
-DTEND:20261217T194500
+DTSTART:20261217T194000
+DTEND:20261217T195500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-1185@kaoyan.local
+UID:20261217-1195@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261217T194500
-DTEND:20261217T203000
-SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261217-1230@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261217T203000
+DTSTART:20261217T195500
 DTEND:20261217T204500
-SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+SUMMARY:政治 · 背诵
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5637,19 +4909,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T204500
 DTEND:20261217T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5659,19 +4928,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261217T205000
 DTEND:20261217T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5681,19 +4947,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T080000
 DTEND:20261218T083000
 SUMMARY:通勤 · 去新东方
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】路上不学习\n可以听听力或看作文模板
- ，别硬背\n下一格：08:30 数学（对齐考场 8:30）
+DESCRIPTION:【周五】路上不学习\n下一格：08:30 数学（对齐
+ 考场 8:30）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5703,25 +4969,22 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T083000
 DTEND:20261218T093000
 SUMMARY:数学 · 自己做 · 错题速览 + 公式默写
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：错题速览 + 公式默
- 写\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：错题速览 + 公式默写\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：错题速览 + 公式默
- 写\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：错题速览 + 公式默写\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n先自
- 己做，不许翻书、不许看答案\n任务：错题速览 + 公式默
- 写\n写不出来的先跳过，把题号记在纸上\n下一格：09:30 
- 休息 10 分钟
+DESCRIPTION:【周五】8:30 准时开始，对齐考场时间轴\n任务
+ ：错题速览 + 公式默写\n写不出来的记下题号\n下一格：0
+ 9:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5731,19 +4994,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T093000
 DTEND:20261218T094000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要离开太远\n考场中间不上厕所，练
- 这个节奏\n下一格：09:40 数学听讲
+DESCRIPTION:短休息，不要离开太远\n下一格：09:40 数学听讲
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5753,19 +5013,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T094000
 DTEND:20261218T104000
 SUMMARY:数学 · 第二段 · 看笔记，不碰新题
-DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题，
- 只把会做的写熟\n下一格：10:40 休息 10 分钟
+DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题\n
+ 下一格：10:40 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题，
- 只把会做的写熟\n下一格：10:40 休息 10 分钟
+DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题\n
+ 下一格：10:40 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题，
- 只把会做的写熟\n下一格：10:40 休息 10 分钟
+DESCRIPTION:【周五】任务：看笔记，不碰新题\n不碰新题\n
+ 下一格：10:40 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5775,16 +5035,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T104000
 DTEND:20261218T105000
 SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘 + 整理错题
+DESCRIPTION:短休息\n下一格：10:50 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5794,22 +5054,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T105000
 DTEND:20261218T113000
 SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】错题不看答案重写一遍\n把「错因一句
- 话」写在题号旁边\n整理进错题本\n11:30 收手，正好是考
- 场交卷时间
+DESCRIPTION:【周五】错题不看答案重写\n写「错因一句话」\
+ n11:30 收手，正好考场交卷时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5819,22 +5076,19 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T113000
 DTEND:20261218T134500
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n必须睡 20–30 分钟，
- 睡不着也躺着闭眼\n下一格：13:45 预备，14:00 准时开始 40
- 8
+DESCRIPTION:这一格算休息\n必须睡 20–30 分钟\n下一格：13:45
+  预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5844,19 +5098,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T134500
 DTEND:20261218T140000
 SUMMARY:预备 · 收心
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上个厕所、喝口水、把资料摆好\n14:00 准点开始
- ，对齐考场时间轴
+DESCRIPTION:14:00 准点开始，对齐 12-19 下午英语场
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5865,23 +5116,20 @@ UID:20261218-0840@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261218T140000
 DTEND:20261218T152000
-SUMMARY:408（上半）
-DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+SUMMARY:英语 · 整套阅读（限时）
+DESCRIPTION:【周五】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+DESCRIPTION:【周五】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】14:00 准时开始，对齐考场时间轴\n任务
- ：按课程进度走，课堂跟着记\n下一格：15:20 休息 15 分
- 钟
+DESCRIPTION:【周五】对齐 12-19 下午 14:00 英语场\n做 4 篇阅
+ 读，每篇 18 分钟\n下一格：15:20 休息 15 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5891,16 +5139,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T152000
 DTEND:20261218T153500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不要走远\n下一格：15:35 408 下半
+DESCRIPTION:短休息\n下一格：15:35 英语作文
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5909,20 +5157,20 @@ UID:20261218-0935@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261218T153500
 DTEND:20261218T170000
-SUMMARY:408（下半）
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+SUMMARY:英语 · 作文默写
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【周五】接着上半的内容\n17:00 收手，正好是考
- 场交卷时间\n下一格：17:00 晚饭 + 散步
+DESCRIPTION:大作文 + 小作文各写一篇，限时\n17:00 收手，正
+ 好 12-19 英语交卷时间\n下一格：17:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5932,19 +5180,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T170000
 DTEND:20261218T183000
 SUMMARY:晚饭 + 散步（长休息）
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，不排任务\n离开教室，走动半小
- 时以上\n下一格：18:30 政治选择
+DESCRIPTION:这一格算休息\n下一格：18:30 政治
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5952,84 +5197,59 @@ BEGIN:VEVENT
 UID:20261218-1110@kaoyan.local
 DTSTAMP:20261204T130000Z
 DTSTART:20261218T183000
-DTEND:20261218T193000
+DTEND:20261218T194000
 SUMMARY:政治 · 肖八选择题
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周五】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周五】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做选择，做完立刻订正\n错题标红，不抄题干\
- n下一格：19:30 休息 15 分钟
+DESCRIPTION:【周五】晚上补政治选择\n下一格：19:40 休息 15 
+ 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-1170@kaoyan.local
+UID:20261218-1180@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261218T193000
-DTEND:20261218T194500
+DTSTART:20261218T194000
+DTEND:20261218T195500
 SUMMARY:休息 · 15 分钟
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息，不动脑子\n下一格：19:45 政治背诵
+DESCRIPTION:短休息\n下一格：19:55 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-1185@kaoyan.local
+UID:20261218-1195@kaoyan.local
 DTSTAMP:20261204T130000Z
-DTSTART:20261218T194500
-DTEND:20261218T203000
-SUMMARY:政治 · 背诵
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-CATEGORIES:核心
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:肖四 / 肖八大题要点\n只背关键词，不背整段\n
- 下一格：20:30 英语
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218-1230@kaoyan.local
-DTSTAMP:20261204T130000Z
-DTSTART:20261218T203000
+DTSTART:20261218T195500
 DTEND:20261218T204500
-SUMMARY:英语 · 作文 / 阅读
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+SUMMARY:政治 · 背诵
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:作文模板背到能默写，或做 1 篇阅读\n单词用碎
- 片时间，不占格子\n下一格：20:45 收拾
+DESCRIPTION:肖四大题要点\n下一格：20:45 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6039,19 +5259,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T204500
 DTEND:20261218T205000
 SUMMARY:收拾 · 准备离开
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:纸笔收好，明天要用的东西装包\n下一格：20:50 
- 离开新东方
+DESCRIPTION:纸笔收好\n下一格：20:50 离校
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6061,19 +5278,16 @@ DTSTAMP:20261204T130000Z
 DTSTART:20261218T205000
 DTEND:20261218T212000
 SUMMARY:结束学习 · 离开新东方
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:20:50 硬性收工，不许多留 1 分钟\n路上不学习\n
- 回家后是自由时间
+DESCRIPTION:20:50 硬性收工\n回家后自由
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
