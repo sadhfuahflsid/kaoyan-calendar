@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//kaoyan-pomodoro//kaoyan-plan v38//CN
+PRODID:-//kaoyan-pomodoro//kaoyan-plan v39//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:2026 考研冲刺（白天做题 · 晚上听课）
@@ -166,46 +166,46 @@ BEGIN:VEVENT
 UID:20261204-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T113000
-DTEND:20261204T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261204T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261204-0770@kaoyan.local
+UID:20261204-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261204T125000
+DTSTART:20261204T124000
 DTEND:20261204T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -669,46 +669,46 @@ BEGIN:VEVENT
 UID:20261205-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T113000
-DTEND:20261205T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261205T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-0770@kaoyan.local
+UID:20261205-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261205T125000
+DTSTART:20261205T124000
 DTEND:20261205T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1172,46 +1172,46 @@ BEGIN:VEVENT
 UID:20261206-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T113000
-DTEND:20261206T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261206T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261206-0770@kaoyan.local
+UID:20261206-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261206T125000
+DTSTART:20261206T124000
 DTEND:20261206T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1675,46 +1675,46 @@ BEGIN:VEVENT
 UID:20261207-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T113000
-DTEND:20261207T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261207T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-0770@kaoyan.local
+UID:20261207-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261207T125000
+DTSTART:20261207T124000
 DTEND:20261207T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2178,46 +2178,46 @@ BEGIN:VEVENT
 UID:20261210-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T113000
-DTEND:20261210T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261210T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261210-0770@kaoyan.local
+UID:20261210-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261210T125000
+DTSTART:20261210T124000
 DTEND:20261210T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2681,46 +2681,46 @@ BEGIN:VEVENT
 UID:20261211-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T113000
-DTEND:20261211T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261211T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261211-0770@kaoyan.local
+UID:20261211-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261211T125000
+DTSTART:20261211T124000
 DTEND:20261211T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3184,46 +3184,46 @@ BEGIN:VEVENT
 UID:20261212-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T113000
-DTEND:20261212T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261212T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-0770@kaoyan.local
+UID:20261212-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261212T125000
+DTSTART:20261212T124000
 DTEND:20261212T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3687,46 +3687,46 @@ BEGIN:VEVENT
 UID:20261213-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T113000
-DTEND:20261213T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261213T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-0770@kaoyan.local
+UID:20261213-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261213T125000
+DTSTART:20261213T124000
 DTEND:20261213T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4190,46 +4190,46 @@ BEGIN:VEVENT
 UID:20261214-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T113000
-DTEND:20261214T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261214T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-0770@kaoyan.local
+UID:20261214-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261214T125000
+DTSTART:20261214T124000
 DTEND:20261214T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4693,46 +4693,46 @@ BEGIN:VEVENT
 UID:20261215-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T113000
-DTEND:20261215T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261215T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-0770@kaoyan.local
+UID:20261215-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261215T125000
+DTSTART:20261215T124000
 DTEND:20261215T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5196,46 +5196,46 @@ BEGIN:VEVENT
 UID:20261216-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T113000
-DTEND:20261216T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261216T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-0770@kaoyan.local
+UID:20261216-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261216T125000
+DTSTART:20261216T124000
 DTEND:20261216T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5699,46 +5699,46 @@ BEGIN:VEVENT
 UID:20261217-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T113000
-DTEND:20261217T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261217T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-0770@kaoyan.local
+UID:20261217-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261217T125000
+DTSTART:20261217T124000
 DTEND:20261217T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6202,46 +6202,46 @@ BEGIN:VEVENT
 UID:20261218-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T113000
-DTEND:20261218T125000
-SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
-CATEGORIES:休息
+DTEND:20261218T124000
+SUMMARY:英语 · 作文 / 阅读（70 分钟）
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，80 分钟\n午睡压到 15–20 分钟就
- 够了\n下一格：12:50 英语
+DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
+ 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
+ 2:40 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-0770@kaoyan.local
+UID:20261218-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261218T125000
+DTSTART:20261218T124000
 DTEND:20261218T135000
-SUMMARY:英语 · 作文 / 阅读（60 分钟）
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
-CATEGORIES:核心
+SUMMARY:午饭 + 午休（长休息）
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:下午这一段专门给英语\n大作文模板默写 + 1 篇
- 阅读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格
- ：13:50 预备
+DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
+ n下一格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6611,21 +6611,43 @@ BEGIN:VEVENT
 UID:20261208-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261208T124000
-DTEND:20261208T140000
+DTEND:20261208T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:必须睡 20 分钟，下午还有 2 小时课\n下一格：14:
- 00 英语阅读课（续）
+DESCRIPTION:必须睡 15–20 分钟，下午还有 2 小时课\n下一格
+ ：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:必须睡 20 分钟，下午还有 2 小时课\n下一格：14:
- 00 英语阅读课（续）
+DESCRIPTION:必须睡 15–20 分钟，下午还有 2 小时课\n下一格
+ ：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:必须睡 20 分钟，下午还有 2 小时课\n下一格：14:
- 00 英语阅读课（续）
+DESCRIPTION:必须睡 15–20 分钟，下午还有 2 小时课\n下一格
+ ：13:50 预备
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-0830@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261208T135000
+DTEND:20261208T140000
+SUMMARY:预备 · 回教室
+DESCRIPTION:上个厕所、喝水\n下一格：14:00 英语阅读课（续
+ ）
+CATEGORIES:休息
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:上个厕所、喝水\n下一格：14:00 英语阅读课（续
+ ）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:上个厕所、喝水\n下一格：14:00 英语阅读课（续
+ ）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6939,18 +6961,37 @@ BEGIN:VEVENT
 UID:20261209-0760@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261209T124000
-DTEND:20261209T140000
+DTEND:20261209T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:必须睡 20 分钟\n下一格：14:00 数学做题
+DESCRIPTION:必须睡 15–20 分钟\n下一格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:必须睡 20 分钟\n下一格：14:00 数学做题
+DESCRIPTION:必须睡 15–20 分钟\n下一格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:必须睡 20 分钟\n下一格：14:00 数学做题
+DESCRIPTION:必须睡 15–20 分钟\n下一格：13:50 预备
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-0830@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261209T135000
+DTEND:20261209T140000
+SUMMARY:预备 · 收心
+DESCRIPTION:14:00 准点开始数学\n下一格：14:00 数学做题
+CATEGORIES:休息
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:14:00 准点开始数学\n下一格：14:00 数学做题
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:14:00 准点开始数学\n下一格：14:00 数学做题
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
