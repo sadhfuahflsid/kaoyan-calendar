@@ -1,9 +1,10 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//kaoyan-pomodoro//kaoyan-plan v40//CN
+PRODID:-//kaoyan-pomodoro//kaoyan-plan v41//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:2026 考研冲刺（白天做题 · 晚上听课）
+X-WR-CALNAME:2026 考研冲刺（早上背书 · 白天做题 · 晚上听
+ 课）
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:20261204-0450@kaoyan.local
@@ -11,19 +12,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261204T073000
 DTEND:20261204T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -33,19 +34,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261204T080000
 DTEND:20261204T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -53,27 +51,43 @@ BEGIN:VEVENT
 UID:20261204-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T083000
-DTEND:20261204T093000
-SUMMARY:数学 · 做题 ① · 2017 选填（限时，不查书）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2017 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DTEND:20261204T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2017 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2017 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261204T090000
+DTEND:20261204T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -81,40 +95,46 @@ BEGIN:VEVENT
 UID:20261204-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T093000
-DTEND:20261204T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261204T103000
+SUMMARY:数学 · 做题 ① · 2017 选填（限时，不查书）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2017 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2017 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2017 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261204-0580@kaoyan.local
+UID:20261204-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261204T094000
+DTSTART:20261204T103000
 DTEND:20261204T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -122,43 +142,21 @@ BEGIN:VEVENT
 UID:20261204-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T104000
-DTEND:20261204T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261204T105000
 DTEND:20261204T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -166,46 +164,43 @@ BEGIN:VEVENT
 UID:20261204-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T113000
-DTEND:20261204T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261204T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261204-0760@kaoyan.local
+UID:20261204-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261204T124000
+DTSTART:20261204T121000
 DTEND:20261204T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -427,65 +422,68 @@ BEGIN:VEVENT
 UID:20261204-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261204T195000
-DTEND:20261204T203000
+DTEND:20261204T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261204-1230@kaoyan.local
+UID:20261204-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261204T203000
-DTEND:20261204T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261204T204000
+DTEND:20261204T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261204-1260@kaoyan.local
+UID:20261204-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261204T210000
+DTSTART:20261204T212000
 DTEND:20261204T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -495,19 +493,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261205T073000
 DTEND:20261205T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -517,19 +515,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261205T080000
 DTEND:20261205T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -537,27 +532,43 @@ BEGIN:VEVENT
 UID:20261205-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T083000
-DTEND:20261205T093000
-SUMMARY:数学 · 做题 ① · 2018 选填（限时，不查书）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2018 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DTEND:20261205T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2018 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2018 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261205T090000
+DTEND:20261205T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -565,40 +576,46 @@ BEGIN:VEVENT
 UID:20261205-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T093000
-DTEND:20261205T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261205T103000
+SUMMARY:数学 · 做题 ① · 2018 选填（限时，不查书）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2018 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2018 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2018 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-0580@kaoyan.local
+UID:20261205-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261205T094000
+DTSTART:20261205T103000
 DTEND:20261205T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -606,43 +623,21 @@ BEGIN:VEVENT
 UID:20261205-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T104000
-DTEND:20261205T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261205T105000
 DTEND:20261205T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -650,46 +645,43 @@ BEGIN:VEVENT
 UID:20261205-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T113000
-DTEND:20261205T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261205T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-0760@kaoyan.local
+UID:20261205-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261205T124000
+DTSTART:20261205T121000
 DTEND:20261205T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -911,65 +903,68 @@ BEGIN:VEVENT
 UID:20261205-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261205T195000
-DTEND:20261205T203000
+DTEND:20261205T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-1230@kaoyan.local
+UID:20261205-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261205T203000
-DTEND:20261205T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261205T204000
+DTEND:20261205T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-1260@kaoyan.local
+UID:20261205-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261205T210000
+DTSTART:20261205T212000
 DTEND:20261205T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -979,19 +974,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261206T073000
 DTEND:20261206T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1001,19 +996,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261206T080000
 DTEND:20261206T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1021,27 +1013,43 @@ BEGIN:VEVENT
 UID:20261206-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T083000
-DTEND:20261206T093000
-SUMMARY:数学 · 做题 ① · 2019 选填（限时，不查书）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2019 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DTEND:20261206T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2019 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2019 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261206T090000
+DTEND:20261206T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1049,40 +1057,46 @@ BEGIN:VEVENT
 UID:20261206-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T093000
-DTEND:20261206T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261206T103000
+SUMMARY:数学 · 做题 ① · 2019 选填（限时，不查书）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2019 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2019 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2019 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261206-0580@kaoyan.local
+UID:20261206-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261206T094000
+DTSTART:20261206T103000
 DTEND:20261206T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1090,43 +1104,21 @@ BEGIN:VEVENT
 UID:20261206-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T104000
-DTEND:20261206T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261206T105000
 DTEND:20261206T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1134,46 +1126,43 @@ BEGIN:VEVENT
 UID:20261206-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T113000
-DTEND:20261206T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261206T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261206-0760@kaoyan.local
+UID:20261206-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261206T124000
+DTSTART:20261206T121000
 DTEND:20261206T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1395,65 +1384,68 @@ BEGIN:VEVENT
 UID:20261206-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T195000
-DTEND:20261206T203000
+DTEND:20261206T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261206-1230@kaoyan.local
+UID:20261206-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261206T203000
-DTEND:20261206T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261206T204000
+DTEND:20261206T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261206-1260@kaoyan.local
+UID:20261206-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261206T210000
+DTSTART:20261206T212000
 DTEND:20261206T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1463,19 +1455,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261207T073000
 DTEND:20261207T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1485,19 +1477,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261207T080000
 DTEND:20261207T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1505,27 +1494,43 @@ BEGIN:VEVENT
 UID:20261207-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T083000
-DTEND:20261207T093000
-SUMMARY:数学 · 做题 ① · 2020 选填（限时，不查书）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2020 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DTEND:20261207T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2020 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2020 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261207T090000
+DTEND:20261207T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1533,40 +1538,46 @@ BEGIN:VEVENT
 UID:20261207-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T093000
-DTEND:20261207T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261207T103000
+SUMMARY:数学 · 做题 ① · 2020 选填（限时，不查书）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2020 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2020 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2020 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-0580@kaoyan.local
+UID:20261207-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261207T094000
+DTSTART:20261207T103000
 DTEND:20261207T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1574,43 +1585,21 @@ BEGIN:VEVENT
 UID:20261207-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T104000
-DTEND:20261207T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261207T105000
 DTEND:20261207T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1618,46 +1607,43 @@ BEGIN:VEVENT
 UID:20261207-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T113000
-DTEND:20261207T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261207T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-0760@kaoyan.local
+UID:20261207-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261207T124000
+DTSTART:20261207T121000
 DTEND:20261207T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1879,65 +1865,68 @@ BEGIN:VEVENT
 UID:20261207-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261207T195000
-DTEND:20261207T203000
+DTEND:20261207T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-1230@kaoyan.local
+UID:20261207-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261207T203000
-DTEND:20261207T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261207T204000
+DTEND:20261207T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-1260@kaoyan.local
+UID:20261207-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261207T210000
+DTSTART:20261207T212000
 DTEND:20261207T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1947,19 +1936,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261210T073000
 DTEND:20261210T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1969,19 +1958,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261210T080000
 DTEND:20261210T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1989,27 +1975,43 @@ BEGIN:VEVENT
 UID:20261210-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T083000
-DTEND:20261210T093000
-SUMMARY:数学 · 做题 ① · 2022 选填（限时，不查书）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2022 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DTEND:20261210T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2022 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2022 选填（限时，不查书）\
- n写不出来的记题号，并写一行「我卡在哪」\n下一格：09
- :30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261210T090000
+DTEND:20261210T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2017,40 +2019,46 @@ BEGIN:VEVENT
 UID:20261210-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T093000
-DTEND:20261210T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261210T103000
+SUMMARY:数学 · 做题 ① · 2022 选填（限时，不查书）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2022 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2022 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2022 选填（限时，不查书
+ ）\n写不出来的记题号，写一行「我卡在哪」\n下一格：1
+ 0:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261210-0580@kaoyan.local
+UID:20261210-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261210T094000
+DTSTART:20261210T103000
 DTEND:20261210T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2058,43 +2066,21 @@ BEGIN:VEVENT
 UID:20261210-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T104000
-DTEND:20261210T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261210T105000
 DTEND:20261210T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2102,46 +2088,43 @@ BEGIN:VEVENT
 UID:20261210-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T113000
-DTEND:20261210T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261210T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261210-0760@kaoyan.local
+UID:20261210-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261210T124000
+DTSTART:20261210T121000
 DTEND:20261210T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2363,65 +2346,68 @@ BEGIN:VEVENT
 UID:20261210-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261210T195000
-DTEND:20261210T203000
+DTEND:20261210T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261210-1230@kaoyan.local
+UID:20261210-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261210T203000
-DTEND:20261210T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261210T204000
+DTEND:20261210T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261210-1260@kaoyan.local
+UID:20261210-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261210T210000
+DTSTART:20261210T212000
 DTEND:20261210T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2431,19 +2417,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261211T073000
 DTEND:20261211T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2453,19 +2439,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261211T080000
 DTEND:20261211T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2473,27 +2456,43 @@ BEGIN:VEVENT
 UID:20261211-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T083000
-DTEND:20261211T093000
-SUMMARY:数学 · 做题 ① · 2023 整套（写不完的记题号）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2023 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DTEND:20261211T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2023 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2023 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261211T090000
+DTEND:20261211T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2501,40 +2500,46 @@ BEGIN:VEVENT
 UID:20261211-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T093000
-DTEND:20261211T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261211T103000
+SUMMARY:数学 · 做题 ① · 2023 整套（写不完的记题号）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2023 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2023 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2023 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261211-0580@kaoyan.local
+UID:20261211-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261211T094000
+DTSTART:20261211T103000
 DTEND:20261211T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2542,43 +2547,21 @@ BEGIN:VEVENT
 UID:20261211-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T104000
-DTEND:20261211T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261211T105000
 DTEND:20261211T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2586,46 +2569,43 @@ BEGIN:VEVENT
 UID:20261211-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T113000
-DTEND:20261211T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261211T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261211-0760@kaoyan.local
+UID:20261211-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261211T124000
+DTSTART:20261211T121000
 DTEND:20261211T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2847,65 +2827,68 @@ BEGIN:VEVENT
 UID:20261211-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261211T195000
-DTEND:20261211T203000
+DTEND:20261211T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261211-1230@kaoyan.local
+UID:20261211-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261211T203000
-DTEND:20261211T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261211T204000
+DTEND:20261211T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261211-1260@kaoyan.local
+UID:20261211-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261211T210000
+DTSTART:20261211T212000
 DTEND:20261211T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2915,19 +2898,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261212T073000
 DTEND:20261212T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2937,19 +2920,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261212T080000
 DTEND:20261212T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2957,27 +2937,43 @@ BEGIN:VEVENT
 UID:20261212-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T083000
-DTEND:20261212T093000
-SUMMARY:数学 · 做题 ① · 重写 2023 写不出的题
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2023 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DTEND:20261212T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2023 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2023 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261212T090000
+DTEND:20261212T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2985,40 +2981,46 @@ BEGIN:VEVENT
 UID:20261212-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T093000
-DTEND:20261212T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261212T103000
+SUMMARY:数学 · 做题 ① · 重写 2023 写不出的题
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2023 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2023 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2023 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-0580@kaoyan.local
+UID:20261212-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261212T094000
+DTSTART:20261212T103000
 DTEND:20261212T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3026,43 +3028,21 @@ BEGIN:VEVENT
 UID:20261212-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T104000
-DTEND:20261212T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261212T105000
 DTEND:20261212T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3070,46 +3050,43 @@ BEGIN:VEVENT
 UID:20261212-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T113000
-DTEND:20261212T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261212T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-0760@kaoyan.local
+UID:20261212-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261212T124000
+DTSTART:20261212T121000
 DTEND:20261212T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3331,65 +3308,68 @@ BEGIN:VEVENT
 UID:20261212-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261212T195000
-DTEND:20261212T203000
+DTEND:20261212T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-1230@kaoyan.local
+UID:20261212-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261212T203000
-DTEND:20261212T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261212T204000
+DTEND:20261212T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-1260@kaoyan.local
+UID:20261212-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261212T210000
+DTSTART:20261212T212000
 DTEND:20261212T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3399,19 +3379,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261213T073000
 DTEND:20261213T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3421,19 +3401,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261213T080000
 DTEND:20261213T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3441,27 +3418,43 @@ BEGIN:VEVENT
 UID:20261213-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T083000
-DTEND:20261213T093000
-SUMMARY:数学 · 做题 ① · 2024 整套（写不完的记题号）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2024 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DTEND:20261213T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2024 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2024 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261213T090000
+DTEND:20261213T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3469,40 +3462,46 @@ BEGIN:VEVENT
 UID:20261213-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T093000
-DTEND:20261213T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261213T103000
+SUMMARY:数学 · 做题 ① · 2024 整套（写不完的记题号）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2024 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2024 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2024 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-0580@kaoyan.local
+UID:20261213-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261213T094000
+DTSTART:20261213T103000
 DTEND:20261213T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3510,43 +3509,21 @@ BEGIN:VEVENT
 UID:20261213-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T104000
-DTEND:20261213T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261213T105000
 DTEND:20261213T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3554,46 +3531,43 @@ BEGIN:VEVENT
 UID:20261213-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T113000
-DTEND:20261213T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261213T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-0760@kaoyan.local
+UID:20261213-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261213T124000
+DTSTART:20261213T121000
 DTEND:20261213T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3815,65 +3789,68 @@ BEGIN:VEVENT
 UID:20261213-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261213T195000
-DTEND:20261213T203000
+DTEND:20261213T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-1230@kaoyan.local
+UID:20261213-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261213T203000
-DTEND:20261213T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261213T204000
+DTEND:20261213T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-1260@kaoyan.local
+UID:20261213-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261213T210000
+DTSTART:20261213T212000
 DTEND:20261213T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3883,19 +3860,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261214T073000
 DTEND:20261214T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3905,19 +3882,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261214T080000
 DTEND:20261214T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3925,27 +3899,43 @@ BEGIN:VEVENT
 UID:20261214-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T083000
-DTEND:20261214T093000
-SUMMARY:数学 · 做题 ① · 重写 2024 写不出的题
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2024 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DTEND:20261214T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2024 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2024 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261214T090000
+DTEND:20261214T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3953,40 +3943,46 @@ BEGIN:VEVENT
 UID:20261214-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T093000
-DTEND:20261214T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261214T103000
+SUMMARY:数学 · 做题 ① · 重写 2024 写不出的题
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2024 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2024 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2024 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-0580@kaoyan.local
+UID:20261214-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261214T094000
+DTSTART:20261214T103000
 DTEND:20261214T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3994,43 +3990,21 @@ BEGIN:VEVENT
 UID:20261214-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T104000
-DTEND:20261214T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261214-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261214T105000
 DTEND:20261214T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4038,46 +4012,43 @@ BEGIN:VEVENT
 UID:20261214-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T113000
-DTEND:20261214T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261214T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-0760@kaoyan.local
+UID:20261214-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261214T124000
+DTSTART:20261214T121000
 DTEND:20261214T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4299,65 +4270,68 @@ BEGIN:VEVENT
 UID:20261214-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261214T195000
-DTEND:20261214T203000
+DTEND:20261214T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-1230@kaoyan.local
+UID:20261214-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261214T203000
-DTEND:20261214T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261214T204000
+DTEND:20261214T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-1260@kaoyan.local
+UID:20261214-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261214T210000
+DTSTART:20261214T212000
 DTEND:20261214T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4367,19 +4341,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261215T073000
 DTEND:20261215T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4389,19 +4363,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261215T080000
 DTEND:20261215T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4409,27 +4380,43 @@ BEGIN:VEVENT
 UID:20261215-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T083000
-DTEND:20261215T093000
-SUMMARY:数学 · 做题 ① · 2025 整套（写不完的记题号）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2025 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DTEND:20261215T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2025 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2025 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261215T090000
+DTEND:20261215T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4437,40 +4424,46 @@ BEGIN:VEVENT
 UID:20261215-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T093000
-DTEND:20261215T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261215T103000
+SUMMARY:数学 · 做题 ① · 2025 整套（写不完的记题号）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2025 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2025 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2025 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-0580@kaoyan.local
+UID:20261215-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261215T094000
+DTSTART:20261215T103000
 DTEND:20261215T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4478,43 +4471,21 @@ BEGIN:VEVENT
 UID:20261215-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T104000
-DTEND:20261215T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261215-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261215T105000
 DTEND:20261215T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4522,46 +4493,43 @@ BEGIN:VEVENT
 UID:20261215-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T113000
-DTEND:20261215T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261215T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-0760@kaoyan.local
+UID:20261215-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261215T124000
+DTSTART:20261215T121000
 DTEND:20261215T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4783,65 +4751,68 @@ BEGIN:VEVENT
 UID:20261215-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261215T195000
-DTEND:20261215T203000
+DTEND:20261215T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-1230@kaoyan.local
+UID:20261215-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261215T203000
-DTEND:20261215T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261215T204000
+DTEND:20261215T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-1260@kaoyan.local
+UID:20261215-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261215T210000
+DTSTART:20261215T212000
 DTEND:20261215T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4851,19 +4822,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261216T073000
 DTEND:20261216T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4873,19 +4844,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261216T080000
 DTEND:20261216T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4893,27 +4861,43 @@ BEGIN:VEVENT
 UID:20261216-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T083000
-DTEND:20261216T093000
-SUMMARY:数学 · 做题 ① · 重写 2025 写不出的题
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2025 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DTEND:20261216T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2025 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2025 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261216T090000
+DTEND:20261216T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4921,40 +4905,46 @@ BEGIN:VEVENT
 UID:20261216-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T093000
-DTEND:20261216T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261216T103000
+SUMMARY:数学 · 做题 ① · 重写 2025 写不出的题
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2025 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2025 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2025 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-0580@kaoyan.local
+UID:20261216-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261216T094000
+DTSTART:20261216T103000
 DTEND:20261216T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4962,43 +4952,21 @@ BEGIN:VEVENT
 UID:20261216-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T104000
-DTEND:20261216T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261216T105000
 DTEND:20261216T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5006,46 +4974,43 @@ BEGIN:VEVENT
 UID:20261216-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T113000
-DTEND:20261216T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261216T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-0760@kaoyan.local
+UID:20261216-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261216T124000
+DTSTART:20261216T121000
 DTEND:20261216T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5267,65 +5232,68 @@ BEGIN:VEVENT
 UID:20261216-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261216T195000
-DTEND:20261216T203000
+DTEND:20261216T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-1230@kaoyan.local
+UID:20261216-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261216T203000
-DTEND:20261216T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261216T204000
+DTEND:20261216T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-1260@kaoyan.local
+UID:20261216-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261216T210000
+DTSTART:20261216T212000
 DTEND:20261216T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5335,19 +5303,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261217T073000
 DTEND:20261217T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5357,19 +5325,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261217T080000
 DTEND:20261217T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5377,27 +5342,43 @@ BEGIN:VEVENT
 UID:20261217-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T083000
-DTEND:20261217T093000
-SUMMARY:数学 · 做题 ① · 2026 整套（写不完的记题号）
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2026 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DTEND:20261217T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2026 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：2026 整套（写不完的记题号
- ）\n写不出来的记题号，并写一行「我卡在哪」\n下一格
- ：09:30 休息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261217T090000
+DTEND:20261217T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5405,40 +5386,46 @@ BEGIN:VEVENT
 UID:20261217-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T093000
-DTEND:20261217T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261217T103000
+SUMMARY:数学 · 做题 ① · 2026 整套（写不完的记题号）
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2026 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2026 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：2026 整套（写不完的记题
+ 号）\n写不出来的记题号，写一行「我卡在哪」\n下一格
+ ：10:30 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-0580@kaoyan.local
+UID:20261217-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261217T094000
+DTSTART:20261217T103000
 DTEND:20261217T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5446,43 +5433,21 @@ BEGIN:VEVENT
 UID:20261217-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T104000
-DTEND:20261217T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261217-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261217T105000
 DTEND:20261217T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5490,46 +5455,43 @@ BEGIN:VEVENT
 UID:20261217-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T113000
-DTEND:20261217T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261217T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-0760@kaoyan.local
+UID:20261217-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261217T124000
+DTSTART:20261217T121000
 DTEND:20261217T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5751,65 +5713,68 @@ BEGIN:VEVENT
 UID:20261217-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261217T195000
-DTEND:20261217T203000
+DTEND:20261217T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-1230@kaoyan.local
+UID:20261217-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261217T203000
-DTEND:20261217T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261217T204000
+DTEND:20261217T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-1260@kaoyan.local
+UID:20261217-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261217T210000
+DTSTART:20261217T212000
 DTEND:20261217T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5819,19 +5784,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261218T073000
 DTEND:20261218T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午 3 小时数学
- 靠它\n下一格：08:00 通勤
+DESCRIPTION:7:30 起，不许赖床\n早餐要吃，上午任务重\n下一
+ 格：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5841,19 +5806,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261218T080000
 DTEND:20261218T083000
 SUMMARY:通勤 · 去教室
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:路上不学习\n下一格：08:30 数学做题（对齐考场 
- 8:30）
+DESCRIPTION:路上不学习\n下一格：08:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5861,27 +5823,43 @@ BEGIN:VEVENT
 UID:20261218-0510@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T083000
-DTEND:20261218T093000
-SUMMARY:数学 · 做题 ① · 重写 2026 写不出的题
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2026 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DTEND:20261218T090000
+SUMMARY:政治 · 背诵（30 分钟）
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2026 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:8:30 准时开始，对齐考场时间轴\n先自己做，不
- 许翻书、不许看答案\n任务：重写 2026 写不出的题\n写不
- 出来的记题号，并写一行「我卡在哪」\n下一格：09:30 休
- 息 10 分钟
+DESCRIPTION:早上脑子最清楚，先背政治\n肖四大题要点，只
+ 背关键词，不背整段\n下一格：09:00 英语背书
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-0540@kaoyan.local
+DTSTAMP:20261206T020000Z
+DTSTART:20261218T090000
+DTEND:20261218T093000
+SUMMARY:英语 · 背作文模板（30 分钟）
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+CATEGORIES:核心
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:大作文模板 + 小作文 3 类\n背到能默写，不是能
+ 看懂\n下一格：09:30 数学做题（对齐考场）
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5889,40 +5867,46 @@ BEGIN:VEVENT
 UID:20261218-0570@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T093000
-DTEND:20261218T094000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
-CATEGORIES:休息
+DTEND:20261218T103000
+SUMMARY:数学 · 做题 ① · 重写 2026 写不出的题
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2026 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
+CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2026 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：09:40 数学做题 ②
+DESCRIPTION:9:30 开始数学（背完书脑子已热）\n先自己做，
+ 不许翻书、不许看答案\n任务：重写 2026 写不出的题\n写
+ 不出来的记题号，写一行「我卡在哪」\n下一格：10:30 休
+ 息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-0580@kaoyan.local
+UID:20261218-0630@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261218T094000
+DTSTART:20261218T103000
 DTEND:20261218T104000
-SUMMARY:数学 · 做题 ②（接着做）
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
-CATEGORIES:核心
+SUMMARY:休息 · 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：10:40 
- 休息 10 分钟
+DESCRIPTION:短休息\n下一格：10:40 数学做题 ②
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5930,43 +5914,21 @@ BEGIN:VEVENT
 UID:20261218-0640@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T104000
-DTEND:20261218T105000
-SUMMARY:休息 · 10 分钟
-DESCRIPTION:短休息\n下一格：10:50 复盘
-CATEGORIES:休息
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:-PT5M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：10:50 复盘
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218-0650@kaoyan.local
-DTSTAMP:20261206T020000Z
-DTSTART:20261218T105000
 DTEND:20261218T113000
-SUMMARY:数学 · 复盘 + 整理错题
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+SUMMARY:数学 · 做题 ②（接着做）
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:刚才写不出的题再试一遍（不看答案、不听讲）
- \n把「错因一句话」写在题号旁\n整理进错题本\n11:30 收
- 手，正好考场交卷时间
+DESCRIPTION:继续做题，重点啃写不出来的题\n下一格：11:30 
+ 英语
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5974,46 +5936,43 @@ BEGIN:VEVENT
 UID:20261218-0690@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T113000
-DTEND:20261218T124000
-SUMMARY:英语 · 作文 / 阅读（70 分钟）
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DTEND:20261218T121000
+SUMMARY:英语 · 阅读 / 作文（40 分钟）
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:数学收手后先上英语\n大作文模板默写 + 1 篇阅
- 读，或 2 篇阅读\n单词用碎片时间，不占格子\n下一格：1
- 2:40 午饭
+DESCRIPTION:上午第二段英语：做 1–2 篇阅读，或写一篇作
+ 文\n下一格：12:10 午饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-0760@kaoyan.local
+UID:20261218-0730@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261218T124000
+DTSTART:20261218T121000
 DTEND:20261218T135000
 SUMMARY:午饭 + 午休（长休息）
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:这一格算休息，70 分钟\n午睡 15–20 分钟就够了\
- n下一格：13:50 预备
+DESCRIPTION:这一格算休息，100 分钟\n午睡 15–20 分钟\n下一
+ 格：13:50 预备
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6235,65 +6194,68 @@ BEGIN:VEVENT
 UID:20261218-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261218T195000
-DTEND:20261218T203000
+DTEND:20261218T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天做过的 408 题，现在听讲解\n只听做错的和
- 不会的\n下一格：20:30 背书
+ 不会的\n下一格：20:40 复盘
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-1230@kaoyan.local
+UID:20261218-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261218T203000
-DTEND:20261218T210000
-SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DTSTART:20261218T204000
+DTEND:20261218T212000
+SUMMARY:数学 · 复盘 + 整理错题
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:肖四要点，只背关键词，不背整段\n下一格：21:0
- 0 英语背书
+DESCRIPTION:今天写不出的题再试一遍（不看答案）\n把「错
+ 因一句话」写在题号旁，整理进错题本\n下一格：21:20 收
+ 拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-1260@kaoyan.local
+UID:20261218-1280@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261218T210000
+DTSTART:20261218T212000
 DTEND:20261218T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n21:30 硬
- 性收工，不许多留 1 分钟\n回家后是自由时间
+DESCRIPTION:21:30 硬性收工，不许多留 1 分钟\n回家后是自由
+ 时间
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6303,19 +6265,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261208T073000
 DTEND:20261208T080000
 SUMMARY:起床 · 洗漱 + 早餐
-DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐一定要吃\n下一
- 格：08:00 通勤
+DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐吃扎实\n下一格
+ ：08:00 通勤
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐一定要吃\n下一
- 格：08:00 通勤
+DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐吃扎实\n下一格
+ ：08:00 通勤
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐一定要吃\n下一
- 格：08:00 通勤
+DESCRIPTION:7:30 起\n今天 6 小时英语课，早餐吃扎实\n下一格
+ ：08:00 通勤
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6448,19 +6410,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261208T161500
 DTEND:20261208T172500
 SUMMARY:数学 · 做题 · 2021 选填
-DESCRIPTION:今天数学被课挤到下午，只能 70 分钟\n只做选填
- ，不许翻书\n写不出的记题号\n下一格：17:25 休息
+DESCRIPTION:今天数学被课挤到下午\n只做选填，不许翻书，
+ 写不出的记题号\n下一格：17:25 休息
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天数学被课挤到下午，只能 70 分钟\n只做选填
- ，不许翻书\n写不出的记题号\n下一格：17:25 休息
+DESCRIPTION:今天数学被课挤到下午\n只做选填，不许翻书，
+ 写不出的记题号\n下一格：17:25 休息
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天数学被课挤到下午，只能 70 分钟\n只做选填
- ，不许翻书\n写不出的记题号\n下一格：17:25 休息
+DESCRIPTION:今天数学被课挤到下午\n只做选填，不许翻书，
+ 写不出的记题号\n下一格：17:25 休息
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6489,19 +6451,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261208T173500
 DTEND:20261208T180000
 SUMMARY:408 · 做题（25 分钟，保持手感）
-DESCRIPTION:时间只够这么点，但必须动手\n只做选择题，不
- 听课\n下一格：18:00 晚饭
+DESCRIPTION:时间只够这么点，但必须动手\n只做选择题\n下
+ 一格：18:00 晚饭
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:时间只够这么点，但必须动手\n只做选择题，不
- 听课\n下一格：18:00 晚饭
+DESCRIPTION:时间只够这么点，但必须动手\n只做选择题\n下
+ 一格：18:00 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:时间只够这么点，但必须动手\n只做选择题，不
- 听课\n下一格：18:00 晚饭
+DESCRIPTION:时间只够这么点，但必须动手\n只做选择题\n下
+ 一格：18:00 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6569,65 +6531,62 @@ BEGIN:VEVENT
 UID:20261208-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261208T195000
-DTEND:20261208T203000
+DTEND:20261208T204000
 SUMMARY:408 · 听课
 DESCRIPTION:白天只做了 25 分钟，重点听自己最弱的\n下一格
- ：20:30 背书
+ ：20:40 政治背诵
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天只做了 25 分钟，重点听自己最弱的\n下一格
- ：20:30 背书
+ ：20:40 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:白天只做了 25 分钟，重点听自己最弱的\n下一格
- ：20:30 背书
+ ：20:40 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1230@kaoyan.local
+UID:20261208-1240@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261208T203000
-DTEND:20261208T210000
+DTSTART:20261208T204000
+DTEND:20261208T211000
 SUMMARY:政治 · 背诵（30 分钟）
-DESCRIPTION:今天政治选择砍掉，只保背诵\n肖四要点，只背
- 关键词\n下一格：21:00 英语背书
+DESCRIPTION:今天早上没背成，晚上补\n肖四要点，只背关键
+ 词\n下一格：21:10 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天政治选择砍掉，只保背诵\n肖四要点，只背
- 关键词\n下一格：21:00 英语背书
+DESCRIPTION:今天早上没背成，晚上补\n肖四要点，只背关键
+ 词\n下一格：21:10 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天政治选择砍掉，只保背诵\n肖四要点，只背
- 关键词\n下一格：21:00 英语背书
+DESCRIPTION:今天早上没背成，晚上补\n肖四要点，只背关键
+ 词\n下一格：21:10 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-1260@kaoyan.local
+UID:20261208-1270@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261208T210000
+DTSTART:20261208T211000
 DTEND:20261208T213000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:今天上了 6 小时英语课，趁热把模板背下来\n21:3
- 0 收工
-CATEGORIES:核心
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 收工
+CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天上了 6 小时英语课，趁热把模板背下来\n21:3
- 0 收工
+DESCRIPTION:21:30 收工
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天上了 6 小时英语课，趁热把模板背下来\n21:3
- 0 收工
+DESCRIPTION:21:30 收工
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6738,19 +6697,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261209T140000
 DTEND:20261209T151000
 SUMMARY:数学 · 做题（补回上午落下的）
-DESCRIPTION:上午在上课，这段补做题\n只做选填，不听\n写
- 不出的记题号\n下一格：15:10 休息 10 分钟
+DESCRIPTION:上午在上课，这段补做题\n只做选填，写不出的
+ 记题号\n下一格：15:10 休息 10 分钟
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上午在上课，这段补做题\n只做选填，不听\n写
- 不出的记题号\n下一格：15:10 休息 10 分钟
+DESCRIPTION:上午在上课，这段补做题\n只做选填，写不出的
+ 记题号\n下一格：15:10 休息 10 分钟
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:上午在上课，这段补做题\n只做选填，不听\n写
- 不出的记题号\n下一格：15:10 休息 10 分钟
+DESCRIPTION:上午在上课，这段补做题\n只做选填，写不出的
+ 记题号\n下一格：15:10 休息 10 分钟
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6779,16 +6738,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261209T152000
 DTEND:20261209T163000
 SUMMARY:408 · 做题（补回白天没做的）
-DESCRIPTION:只做题，不听\n下一格：16:30 休息
+DESCRIPTION:只做题，不听\n下一格：16:30 自由休息
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做题，不听\n下一格：16:30 休息
+DESCRIPTION:只做题，不听\n下一格：16:30 自由休息
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:只做题，不听\n下一格：16:30 休息
+DESCRIPTION:只做题，不听\n下一格：16:30 自由休息
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6798,19 +6757,19 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261209T163000
 DTEND:20261209T180000
 SUMMARY:自由休息 · 今天算休整日
-DESCRIPTION:课上完 + 补完，剩下时间松一下\n连续高压需要
- 一个喘息日\n下一格：18:00 晚饭
+DESCRIPTION:课上完 + 补完，剩下时间松一下\n下一格：18:00 
+ 晚饭
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:课上完 + 补完，剩下时间松一下\n连续高压需要
- 一个喘息日\n下一格：18:00 晚饭
+DESCRIPTION:课上完 + 补完，剩下时间松一下\n下一格：18:00 
+ 晚饭
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:课上完 + 补完，剩下时间松一下\n连续高压需要
- 一个喘息日\n下一格：18:00 晚饭
+DESCRIPTION:课上完 + 补完，剩下时间松一下\n下一格：18:00 
+ 晚饭
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6858,16 +6817,16 @@ DTSTAMP:20261206T020000Z
 DTSTART:20261209T194500
 DTEND:20261209T195000
 SUMMARY:休息 · 5 分钟
-DESCRIPTION:短休息\n下一格：19:50 政治背诵
+DESCRIPTION:短休息\n下一格：19:50 英语背书
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：19:50 政治背诵
+DESCRIPTION:短休息\n下一格：19:50 英语背书
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:短休息\n下一格：19:50 政治背诵
+DESCRIPTION:短休息\n下一格：19:50 英语背书
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6876,20 +6835,20 @@ UID:20261209-1190@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261209T195000
 DTEND:20261209T203000
-SUMMARY:政治 · 背诵（40 分钟）
-DESCRIPTION:今天政治课刚上完，趁热背\n下一格：20:30 英语
- 背书
+SUMMARY:英语 · 背作文模板（40 分钟）
+DESCRIPTION:今天早上没背成，晚上补\n大作文模板 + 小作文 
+ 3 类，背到能默写\n下一格：20:30 政治背诵
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天政治课刚上完，趁热背\n下一格：20:30 英语
- 背书
+DESCRIPTION:今天早上没背成，晚上补\n大作文模板 + 小作文 
+ 3 类，背到能默写\n下一格：20:30 政治背诵
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天政治课刚上完，趁热背\n下一格：20:30 英语
- 背书
+DESCRIPTION:今天早上没背成，晚上补\n大作文模板 + 小作文 
+ 3 类，背到能默写\n下一格：20:30 政治背诵
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6897,40 +6856,37 @@ BEGIN:VEVENT
 UID:20261209-1230@kaoyan.local
 DTSTAMP:20261206T020000Z
 DTSTART:20261209T203000
-DTEND:20261209T210000
-SUMMARY:英语 · 背作文模板（30 分钟）
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n下一格
- ：21:00 收拾
+DTEND:20261209T211000
+SUMMARY:政治 · 背诵（40 分钟）
+DESCRIPTION:今天政治课刚上完，趁热背\n下一格：21:10 收拾
 CATEGORIES:核心
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n下一格
- ：21:00 收拾
+DESCRIPTION:今天政治课刚上完，趁热背\n下一格：21:10 收拾
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:大作文模板 + 小作文 3 类，背到能默写\n下一格
- ：21:00 收拾
+DESCRIPTION:今天政治课刚上完，趁热背\n下一格：21:10 收拾
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-1260@kaoyan.local
+UID:20261209-1270@kaoyan.local
 DTSTAMP:20261206T020000Z
-DTSTART:20261209T210000
-DTEND:20261209T211000
-SUMMARY:收拾 · 提前离校
-DESCRIPTION:今天早点走，回去休息\n明天恢复正常
+DTSTART:20261209T211000
+DTEND:20261209T213000
+SUMMARY:收拾 · 准备离开
+DESCRIPTION:21:30 收工，明天恢复正常
 CATEGORIES:休息
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天早点走，回去休息\n明天恢复正常
+DESCRIPTION:21:30 收工，明天恢复正常
 TRIGGER:-PT5M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:今天早点走，回去休息\n明天恢复正常
+DESCRIPTION:21:30 收工，明天恢复正常
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
